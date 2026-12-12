@@ -1,0 +1,7 @@
+SafeRoute AI - simulador academico
+Python 3.11 o superior. Abrir esta carpeta en VS Code.
+En terminal: python -m pip install -r requirements.txt
+Para reproducir el entrenamiento: python entrenar.py
+Para iniciar: python app.py
+Abrir http://127.0.0.1:5000
+Los indicadores son sinteticos (0-100), no mediciones fisicas. Las metricas evalúan reglas sinteticas, no seguridad real. No usar en emergencias.
